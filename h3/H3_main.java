@@ -13,7 +13,7 @@ public class H3_main {
 			fix++;
 		}
 	
-		istVoll = (max== fix);
+		istVoll = (max == fix);
 		
 		System.out.println(istVoll);
 	}

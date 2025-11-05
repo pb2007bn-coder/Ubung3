@@ -23,7 +23,7 @@ public class H1_main {
             rating = rating +2;
         }
 
-        if (guthaben < 0 && Math.abs(monEingang) >= Math.abs(guthaben) && rating < 0) {
+        if (guthaben < 0 && Math.abs(monEingang) >= Math.abs(guthaben)) {
           rating++;  
         }
 
